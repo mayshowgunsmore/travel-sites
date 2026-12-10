@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>旅遊行程站｜mayshowgunsmore</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #0f766e;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.8rem; }
+    .subtitle { color: var(--muted); margin: 0 0 28px; }
+    .grid { display: grid; gap: 16px; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+    }
+    a.card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 20px rgba(15, 118, 110, .08);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: #ccfbf1;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 1.2rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>旅遊行程站</h1>
+    <p class="subtitle">每次旅行一個互動式行程網站</p>
+    <div class="grid">
+      <a class="card" href="./perth/">
+        <span class="tag">規劃中</span>
+        <h2>珀斯旅遊規劃（Perth）</h2>
+        <p>西澳珀斯行程網站（建置中，完成後將由互動行程模板自動組裝發布）。</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

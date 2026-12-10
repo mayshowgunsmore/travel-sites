@@ -1,0 +1,17 @@
+# 旅遊互動網站成品 repo（travel-sites）自動檢查。
+name: 自動檢查
+on:
+  push:
+    branches: [draft, main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: 檢查網站成品與公開安全
+        run: python3 .github/scripts/check_sites.py .
